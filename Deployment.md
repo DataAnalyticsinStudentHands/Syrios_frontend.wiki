@@ -36,7 +36,7 @@ ReactDOM.render(
   document.getElementById('root')
 );
 ```
-And last but not least, the `packge.json` file for has to use the `homepage` setting, e.g.
+And last but not least, the `packge.json` file for the app has to use the `homepage` setting, e.g.
 ```
 "homepage": "/test",
 ```
@@ -44,6 +44,8 @@ And last but not least, the `packge.json` file for has to use the `homepage` set
 After building the app via `npm run build` we utilize pm2 to serve the app on port 500
 
 `pm2 serve build/ 5000 --name "my-test-app" --spa`
+
+The app settings don't impact local development and we can still utilize `npm run start` without any issues.
 
 ## Production
 
