@@ -1,1 +1,1 @@
-Welcome to the Syrios_frontend wiki!
+Documentation for the Syrios Front-end code
