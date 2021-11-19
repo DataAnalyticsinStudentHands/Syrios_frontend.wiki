@@ -2,7 +2,7 @@
 
 We are using a setup with an Apache vhost configuration to proxy the node app. The vhost configuration for instance uses
 ```
-<Location /test>
+<Location /dev>
        ProxyPass         http://localhost:5000
        ProxyPassReverse  http://localhost:5000
 </Location>
@@ -12,7 +12,7 @@ The `public` folder of the app has to contain the following in the `.htaccess` f
 ```
 <IfModule mod_rewrite.c>
 RewriteEngine On
-RewriteBase /myreactapp/
+RewriteBase /dev/
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME} !-l
@@ -29,7 +29,7 @@ import { BrowserRouter as Router } from 'react-router-dom';
 
 ReactDOM.render(
   <React.StrictMode>
-    <Router basename={'/test'}>
+    <Router basename={'/dev'}>
       <App />
     </Router>
   </React.StrictMode>,
@@ -38,12 +38,12 @@ ReactDOM.render(
 ```
 And last but not least, the `packge.json` file for the app has to use the `homepage` setting, e.g.
 ```
-"homepage": "/test",
+"homepage": "/dev",
 ```
 
 After building the app via `npm run build` we utilize pm2 to serve the app on port 500
 
-`pm2 serve build/ 5000 --name "my-test-app" --spa`
+`pm2 serve build/ 5000 --name "my-dev-app" --spa`
 
 The app settings don't impact local development and we can still utilize `npm run start` without any issues.
 
