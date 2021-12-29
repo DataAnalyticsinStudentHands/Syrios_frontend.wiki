@@ -52,6 +52,7 @@ This is achieved by going into the singly type TimelineInfo and adding a new obj
 
 <br />
 There are two types of coin timeline objects you can use, coin_ref_tree and coin_ref_singular <br />
+
 ### coin_ref_singular
 
 Select coin_ref_singular <br />
