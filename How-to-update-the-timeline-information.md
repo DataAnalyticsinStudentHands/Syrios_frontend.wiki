@@ -43,7 +43,7 @@ Then create<br />
   (1) Name<br />
   (2) X_pos (this is where it is along the x axis or left and right on the webpage<br />
   (3) Y_date (this is where it is along the y axis or up and down on the webpage<br />
-  ![create an entry timeline-objects no Coin yet](image/strapi_addnewtimelineobjectselectionbroadbuthovering COIN.png )<br />
+  ![create an entry timeline-objects no Coin yet](image/strapi_addnewtimelineobjectselectionbroadbuthovering_COIN.png )<br />
 
 
 # Events
