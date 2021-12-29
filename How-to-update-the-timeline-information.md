@@ -32,6 +32,7 @@ Lastly, do these final steps and you will be done! <br />
   ![Upload data](image/strapi_importDataAnduncheckuploadAsDraft.png)<br /> 
 # Coin information
 
+### Set timeline-objects
 This is much more complicated than backdrop. <br />
  <br />
 First thing required is you need to upload the coin information into timeline-objects. <br />
@@ -41,10 +42,47 @@ Then select add new timline objects
   ![select add new TimelineObjects](image/strapi_add new timeline-object.png)<br />
 Then create<br />
   (1) Name<br />
-  (2) X_pos (this is where it is along the x axis or left and right on the webpage<br />
-  (3) Y_date (this is where it is along the y axis or up and down on the webpage<br />
+  (2) X_pos (this is where it is along the x axis or left and right on the webpage. min is 0, max is 100)<br />
+  (3) Y_date (this is where it is along the y axis or up and down on the webpage. min is whatever the minimum value of y_date in the backdrop is. Max is the maximum value of the y_date in the backdrop)<br />
   ![create an entry timeline-objects no Coin yet](image/strapi_addnewtimelineobjectselectionbroadbuthovering_COIN.png )<br />
+  <br />
+Now you can create values onto the timeline.<br />
+This is achieved by going into the singly type TimelineInfo and adding a new object. (You may need to scroll down to see the plus sign)<br />
+  ![select timeline-info](image/strapi_selecttimeline-info_andadd.png)<br />
 
+<br />
+There are two types of coin timeline objects you can use, coin_ref_tree and coin_ref_singular <br />
+### coin_ref_singular
+
+Select coin_ref_singular <br />
+  ![coin_ref_singular select](image/strapi_selectCoinRefSingular.png)<br />
+
+Select the coin you want to reference. In this case, I am using Antioch AE (bronze) Alexander 1 Balas
+  ![coin_ref_singular select the select](image/strapi_select_coin_ref_singular_coinRef_select.png )<br />
+
+Click save once you are done <br />
+  ![strapi timelineinfo click save](image/timelineInfo_click_save.png)<br />
+
+Refresh the timeline and it should show up on the timeline <br />
+  ![syrios timeline show coin_ref_singular](image/syrios_timeline_coin_ref_singular_example.png)<br />
+
+### coin_ref_tree
+
+This is how connecting coins work. It's where there is supposed to be a line connecting to another coin.<br />
+Select coin_ref_tree <br />
+  ![coin_ref_tree select](image/strapi_select_coin_ref_tree.png)<br />
+
+Then select the parent and child you want to use<br />
+  (1) This is where the line will come from
+  (2) This is where the line will end
+In this example I am making the line go from Logo to Test_logo
+  ![coin_ref_tree select parent and child](image/strapi_coin_ref_tree_select_parent_child.png)<br />  
+
+Click save once you are done <br />
+  ![strapi timelineinfo click save](image/timelineInfo_click_save.png)<br />
+
+Refresh the timeline and it should show up on the timeline. It will make pretty lines for you!<br />
+  ![syrios timeline show coin_ref_singular](image/syrios_timeline_coin_ref_tree_example.png)<br />
 
 # Events
 
