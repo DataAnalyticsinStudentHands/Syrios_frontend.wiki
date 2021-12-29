@@ -32,7 +32,7 @@ Lastly, do these final steps and you will be done! <br />
   ![Upload data](image/strapi_importDataAnduncheckuploadAsDraft.png)<br /> 
 # Coin information
 
-### Set timeline-objects
+## timeline-objects
 This is much more complicated than backdrop. <br />
  <br />
 First thing required is you need to upload the coin information into timeline-objects. <br />
@@ -44,10 +44,21 @@ Then create<br />
   (1) Name<br />
   (2) X_pos (this is where it is along the x axis or left and right on the webpage. min is 0, max is 100)<br />
   (3) Y_date (this is where it is along the y axis or up and down on the webpage. min is whatever the minimum value of y_date in the backdrop is. Max is the maximum value of the y_date in the backdrop)<br />
+  (4) Select coin
   ![create an entry timeline-objects no Coin yet](image/strapi_addnewtimelineobjectselectionbroadbuthovering_COIN.png )<br />
+Then create all the information necessary for the coin's meta data <br />
+  ![coin metadata](image/strapi_timelineobjects_coin_createanentry.png)<br />
+
+The data above is used to fill out information on the meta data shown like this:
+  ![coin metadata example](image/syrios_timeline_object_coin_metadata.png)<br />
+
   <br />
+
+
+
+## timeline-info
 Now you can create values onto the timeline.<br />
-This is achieved by going into the singly type TimelineInfo and adding a new object. (You may need to scroll down to see the plus sign)<br />
+This is achieved by going into the single type TimelineInfo and adding a new object. (You may need to scroll down to see the plus sign)<br />
   ![select timeline-info](image/strapi_selecttimeline-info_andadd.png)<br />
 
 <br />
