@@ -73,7 +73,7 @@ Select the coin you want to reference. In this case, I am using Antioch AE (bron
   ![coin_ref_singular select the select](image/strapi_select_coin_ref_singular_coinRef_select.png )<br />
 
 Click save once you are done <br />
-  ![strapi timelineinfo click save](image/timelineInfo_click_save.png)<br />
+  ![strapi timelineinfo click save](image/strapi_timeline-info_save.png)<br />
 
 Refresh the timeline and it should show up on the timeline <br />
   ![syrios timeline show coin_ref_singular](image/syrios_timeline_coin_ref_singular_example.png)<br />
@@ -91,7 +91,7 @@ In this example I am making the line go from Logo to Test_logo
   ![coin_ref_tree select parent and child](image/strapi_coin_ref_tree_select_parent_child.png)<br />  
 
 Click save once you are done <br />
-  ![strapi timelineinfo click save](image/timelineInfo_click_save.png)<br />
+  ![strapi timelineinfo click save](image/strapi_timeline-info_save.png)<br />
 
 Refresh the timeline and it should show up on the timeline. It will make pretty lines for you!<br />
   ![syrios timeline show coin_ref_singular](image/syrios_timeline_coin_ref_tree_example.png)<br />
