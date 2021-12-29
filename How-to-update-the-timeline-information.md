@@ -85,8 +85,8 @@ Select coin_ref_tree <br />
   ![coin_ref_tree select](image/strapi_select_coin_ref_tree.png)<br />
 
 Then select the parent and child you want to use<br />
-  (1) This is where the line will come from
-  (2) This is where the line will end
+  (1) This is where the line will come from<br />
+  (2) This is where the line will end<br />
 In this example I am making the line go from Logo to Test_logo
   ![coin_ref_tree select parent and child](image/strapi_coin_ref_tree_select_parent_child.png)<br />  
 
