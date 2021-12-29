@@ -14,21 +14,21 @@ This is the file we need to export to strapi<br />
 After you have gotten your csv file exported, go into the strapi client and click on Import / Export Content<br />
   ![CSV import export button](image/strapi_clickExportAndImportContent.png)<br />
 Then set your: <br />
-  1) Import source to upload file <br />
-  2) Your Import Destination to Timelines <br />
-  3) Lastly drag and drop the csv file into the selection area<br />
+  (1) Import source to upload file <br />
+  (2) Your Import Destination to Timelines <br />
+  (3) Lastly drag and drop the csv file into the selection area<br />
   ![CSV import data](image/strapi_importDataSelection.png)<br />
 Then analyze the CSV file:<br />
   ![Analyze CSV file](image/strapi_importdataanalyze.png)<br />
 The next thing to do is to set each field. <br />
-  1) set field to y_date <br />
-  2) set field to start_roman_x <br />
-  3) set field to end_roman_x <br />
+  (1) set field to y_date <br />
+  (2) set field to start_roman_x <br />
+  (3) set field to end_roman_x <br />
   Do the same for eastern states and hellenistic states. Same is true if a different name is present
   ![Select CSV import data](image/strapi_importdataallselections.png)<br />
 Lastly, do these final steps and you will be done! <br />
-  1. Uncheck upload as draft <br />
-  2. Click Import data <br />
+  (1) Uncheck upload as draft <br />
+  (2) Click Import data <br />
   ![Upload data](image/strapi_importDataAnduncheckuploadAsDraft.png)<br /> 
 # Coin information
 
