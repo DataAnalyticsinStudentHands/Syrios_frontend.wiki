@@ -1,6 +1,14 @@
 # Backdrop
 
-To update the backdrop, you first need to create a CSV file with the corresponding backdrop information To do this, you must export your xlsx file into a csv file. Please google how to do that with the editing software of your choice.<br />
+Before updating Backdrop, you need to manually delete ALL of the data in Timelines. This is super easy, just a little time consuming. <br />
+First you need to select Timelines<br />
+  ![Delete timelines](image/strapi_selecttimelines.png)<br />
+Then select the all box and click delete.<br />
+  ![Delete timelines for realy](image/strapi_timelinesSelectAllAndDelete.png)<br />
+Keep doing this until there are no timeline objects left.
+  ![No timelines left](image/strapi_notimleinesleft.png)<br />
+We are ready to update our data with new information
+Create a CSV file with the corresponding backdrop information To do this, you must export your xlsx file into a csv file. Please google how to do that with the editing software of your choice.<br />
 This is the file we need to export to strapi<br />
   ![CSV extention example](image/csvExtension.png)<br />
 After you have gotten your csv file exported, go into the strapi client and click on Import / Export Content<br />
@@ -13,7 +21,15 @@ Then set your:
 Then analyze the CSV file:<br />
   ![Analyze CSV file](image/strapi_importdataanalyze.png)<br />
 The next thing to do is to set each field.
+  1. set field to y_date
+  2. set field to start_roman_x
+  3. set field to end_roman_x
+  Do the same for eastern states and hellenistic states. Same is true if a different name is present
   ![Select CSV import data](image/strapi_importdataallselections.png)<br />
+Lastly, do these final steps and you will be done!
+  1. Uncheck upload as draft
+  2. Click Import data
+  ![Upload data](image/strapi_importDataAnduncheckuploadAsDraft.png)<br /> 
 # Coin information
 
 # Events
