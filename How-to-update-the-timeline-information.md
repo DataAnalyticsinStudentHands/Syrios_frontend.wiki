@@ -39,7 +39,7 @@ First thing required is you need to upload the coin information into timeline-ob
 To do this first select TimelineObjects. <br />
   ![select timeline-objects collection](image/strapi_selectTimeline-objects.png)<br />
 Then select add new timline objects
-  ![select add new TimelineObjects](image/strapi_add new timeline-object.png)<br />
+  ![select add new TimelineObjects](image/strapi_add_new_timeline-object.png)<br />
 Then create<br />
   (1) Name<br />
   (2) X_pos (this is where it is along the x axis or left and right on the webpage. min is 0, max is 100)<br />
