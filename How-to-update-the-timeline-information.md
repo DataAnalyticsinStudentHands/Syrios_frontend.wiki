@@ -32,6 +32,20 @@ Lastly, do these final steps and you will be done! <br />
   ![Upload data](image/strapi_importDataAnduncheckuploadAsDraft.png)<br /> 
 # Coin information
 
+This is much more complicated than backdrop. <br />
+ <br />
+First thing required is you need to upload the coin information into timeline-objects. <br />
+To do this first select TimelineObjects. <br />
+  ![select timeline-objects collection](image/strapi_selectTimeline-objects.png)<br />
+Then select add new timline objects
+  ![select add new TimelineObjects](image/strapi_add new timeline-object.png)<br />
+Then create<br />
+  (1) Name<br />
+  (2) X_pos (this is where it is along the x axis or left and right on the webpage<br />
+  (3) Y_date (this is where it is along the y axis or up and down on the webpage<br />
+  ![create an entry timeline-objects no Coin yet](image/strapi_addnewtimelineobjectselectionbroadbuthovering COIN.png )<br />
+
+
 # Events
 
 This is incomplete. There is currently no way to create events.
