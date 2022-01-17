@@ -31,6 +31,19 @@ Lastly, do these final steps and you will be done! <br />
   (2) Click Import data <br />
   ![Upload data](image/strapi_importDataAnduncheckuploadAsDraft.png)<br /> 
 
-# Events
+# Coins and Events
 
-This is incomplete. There is currently no way to create events.
+Setting up coins and events is very simple. First create a coin and/or event **missing link** on how to create coins and events
+
+Then go to TimelineInfo and hit the plus button:
+  ![Strapi timelineinfo](image/strapi_timelineInfo.png)<br />
+
+Pick a component. <br />
+  (1) coin_ref_connect is used to draw a connecting line from one coin to another.<br />
+  (2) coin_ref_singular is used to draw a singular coin <br />
+  (3) event_ref is used to draw an event square<br />
+Note about the coin_ref_connect. The line will be drawn from the parent coin to the child coin. Order changes how the line looks.
+  ![strapi pick component](image/strapi_timelineinfoPickcomponent.png) <br />
+
+Once you have picked a component, write down the x and y values (if you are using connect, do so for both child and parent). Y values correspond with the y date. X values go from 0 - 100 and you can place along the axis anywhere you like.
+  ![strapi coin ref singular](image/strapi_timelineinfocoinrefsingular.png)<br />
