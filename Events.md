@@ -54,68 +54,68 @@ You can straight up use an rgb value like so (this is magenta in rgb form):<br /
 Or you can use a hex code if you like, like how the default field is already represented as #f8f8ff which is an offwhite. <br />
 <br />
 Lastly, You can just simply say (in lowercase) almost any color! This is the list of colors you can use: <br />
-aliceblue
-antiquewhite
-aqua
-aquamarine
-azure
-beige
-bisque
-black
-blanchedalmond
-blue
-blueviolet
-brown
-burlywood
-cadetblue
-chartreuse
-chocolate
-coral
-cornflowerblue
-cornsilk
-crimson
-cyan
-darkblue
-darkcyan
-darkgoldenrod
-darkgray
-darkgreen
-darkgrey
-darkkhaki
-darkmagenta
-darkolivegreen
-darkorange
-darkorchid
-darkred
-darksalmon
-darkseagreen
-darkslateblue
-darkslategray
-darkslategrey
-darkturquoise
-darkviolet
-deeppink
-deepskyblue
-dimgrey
-dodgerblue
-firebrick
-floralwhite
-forestgreen
-fuchsia
-gainsboro
-ghostwhite
-gold
-goldenrod
-gray
-green
-greenyellow
-grey
-honeydew
-hotpink
-indianred
-indigo
-ivory
-khaki
+aliceblue <br/>
+antiquewhite <br />
+aqua <br/>
+aquamarine <br/>
+azure <br/>
+beige <br/>
+bisque <br/>
+black <br/>
+blanchedalmond <br/>
+blue <br/>
+blueviolet <br/>
+brown <br/>
+burlywood <br/>
+cadetblue <br/>
+chartreuse <br/>
+chocolate <br/>
+coral <br/>
+cornflowerblue <br/>
+cornsilk <br/>
+crimson <br/>
+cyan <br/>
+darkblue <br/>
+darkcyan <br/>
+darkgoldenrod <br/>
+darkgray <br/>
+darkgreen <br/>
+darkgrey <br/>
+darkkhaki <br/>
+darkmagenta <br/>
+darkolivegreen <br/>
+darkorange <br/>
+darkorchid <br/>
+darkred <br/>
+darksalmon <br/>
+darkseagreen <br/>
+darkslateblue <br/>
+darkslategray <br/>
+darkslategrey <br/>
+darkturquoise <br/>
+darkviolet <br/>
+deeppink <br/>
+deepskyblue <br/>
+dimgrey <br/>
+dodgerblue <br/>
+firebrick <br/>
+floralwhite <br/>
+forestgreen <br/>
+fuchsia <br/>
+gainsboro <br/>
+ghostwhite <br/>
+gold <br/>
+goldenrod <br/>
+gray <br/>
+green <br/>
+greenyellow <br/>
+grey <br/>
+honeydew <br/>
+hotpink <br/>
+indianred <br/>
+indigo <br/>
+ivory <br/>
+khaki <br/>
 lavender 	<br/>
 lavenderblush 	<br/>
 lawngreen 	<br/>
