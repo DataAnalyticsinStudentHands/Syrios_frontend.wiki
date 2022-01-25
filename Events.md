@@ -45,6 +45,7 @@ As you can see, the square representing the event on the timeline is now blue! T
 Roman red: #B85828<br />
 Greek yellow: #F2D16B<br />
 Persian green: #7FA87F<br />
+Default gray: #71797E<br />
 <br />
 Other options: <br />
 <br />
