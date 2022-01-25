@@ -34,6 +34,7 @@ Lastly, do these final steps and you will be done! <br />
 # Coins and Events
 
 Setting up coins and events is very simple. First create a coin and/or event in the Coins and/or Events collection under collection types.
+Here is a tutorial on how to setup [Events](Events)
 
 Then go to TimelineInfo and hit the plus button:
   ![Strapi timelineinfo](image/strapi_timelineInfo.png)<br />
