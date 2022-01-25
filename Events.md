@@ -21,10 +21,10 @@ You are done! <br /><br /><br />
 The 4 tags in this picture are PERSIAN, ROMAN, GREEK, and SYRIA. The way you identify more tags is by listing them with commas. How I got those 4 tags was like this:<br />
 ![strapi_event_tags](image/strapi_eventTagsExample.png)<br />
 
-Those colors you see for each tag is auto generated. The algorithm looks for the word Persian, Roman, or Greek. If true it will assign them a color, otherwise it will default it to the Syria gray color. Here is the current list of colors for tags available:<br /><br />
+Those colors you see for each tag is auto generated. The algorithm looks for the word Persian, Eastern, Roman, or Greek. If true it will assign them a color, otherwise it will default it to the Syria gray color. Here is the current list of colors for tags available:<br /><br />
 roman: '#B85828' (red)<br />
 greek: '#F2D16B' (yellow)<br />
-easternStates: '#7FA87F' (green)<br />
+easternStates / persian: '#7FA87F' (green)<br />
 default: '#71797E' (gray)<br />
 <br /><br /><br />
 
@@ -38,9 +38,9 @@ It might seem confusing as to what the color flag does, but it does do something
 Where it changes in the timeline:
 ![event on timeline color](image/timelineEventExampleBlueColor.png)<br/><br />
 
-As you can see, the filled in color for the image is blue now! It defaults to color #f8f8ff, which is an offwhite. You can select ANY color available in the rgba, rgb, hex, and even some default colors.<br/>
+As you can see, the square representing the event on the timeline is now blue! The default color if #f8f8ff, which is an offwhite. You can select ANY color available in the rgb space.<br/>
 <br/>
-Here are some colors I recommend: <br />
+**Here are some colors I recommend:** <br />
 <br />
 Roman red: #B85828<br />
 Greek yellow: #F2D16B<br />
