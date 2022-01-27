@@ -9,6 +9,8 @@ Keep doing this until there are no timeline objects left.
   ![No timelines left](image/strapi_notimleinesleft.png)<br />
 We are ready to update our data with new information
 Create a CSV file with the corresponding backdrop information To do this, you must export your xlsx file into a csv file. Please google how to do that with the editing software of your choice.<br />
+**TO NOTE:** CE is positive and BCE is negative. DO NOT mix this up.
+<br /> <br />
 This is the file we need to export to strapi<br />
   ![CSV extention example](image/csvExtension.png)<br />
 After you have gotten your csv file exported, go into the strapi client and click on Import / Export Content<br />
