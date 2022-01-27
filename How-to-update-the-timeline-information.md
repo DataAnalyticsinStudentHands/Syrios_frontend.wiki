@@ -48,5 +48,7 @@ Pick a component. <br />
 **Note** about the coin_ref_connect. The line will be drawn from the parent coin to the child coin. Order changes how the line looks.
   ![strapi pick component](image/strapi_timelineinfoPickcomponent.png) <br />
 
-Once you have picked a component, write down the x and y values (if you are using connect, do so for both child and parent). Y values correspond with the y date. X values go from 0 - 100 and you can place along the axis anywhere you like.
+Once you have picked a component, write down the x and y values (if you are using connect, do so for both child and parent). <br />
+Y values correspond with the y date. **BCE is negative dates, and CE is positive dates!** <br />
+X values go from 0 - 100 and you can place along the axis anywhere you like. <br />
   ![strapi coin ref singular](image/strapi_timelineinfocoinrefsingular.png)<br />
