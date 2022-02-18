@@ -12,9 +12,14 @@
 
    ![frame1_3](image/frame1_3.png)
 
+![image](https://user-images.githubusercontent.com/70172849/154750295-6a8d9b32-0586-4bf3-9555-8d7bb7562012.png)
+
+
 3. Frame 2
 
    ![frame2_1](image/frame2_1.png)
+![image](https://user-images.githubusercontent.com/70172849/154750336-dc44f93d-bdfe-45ff-bd33-933dd4cc39f4.png)
+
 
 4. Frame 3
 
@@ -25,36 +30,61 @@
    ![frame3_3](image/frame3_3.png)
 
    ![frame3_4](image/frame3_4.png)
+![image](https://user-images.githubusercontent.com/70172849/154750374-32c4c412-c144-434a-8170-3f0a5ea6991c.png)
+
 
 5. Frame 4
 
    ![frame4_1](image/frame4_1.png)
+![image](https://user-images.githubusercontent.com/70172849/154750392-94f795a8-edb5-4fcc-9628-87905a37e439.png)
 
 6. Frame 5
 
    ![frame5_1](image/frame5_1.png)
 
    ![frame5_2](image/frame5_2.png)
+![image](https://user-images.githubusercontent.com/70172849/154750414-3c4b264a-37e8-4667-a635-8e5ce8ddc517.png)
 
 7. Frame 6
 
    ![frame6_1](image/frame6_1.png)
 
    ![frame6_2](image/frame6_2.png)
+![image](https://user-images.githubusercontent.com/70172849/154750437-2af96181-baf4-418c-982e-5f9064622946.png)
 
 8. Frame 7
 
    ![frame7_1](image/frame7_1.png)
+![image](https://user-images.githubusercontent.com/70172849/154750462-5c36b2fb-2cc5-41ee-833a-32b4550b2f1a.png)
 
 9. Frame 8
 
    ![frame8_1](image/frame8_1.png)
+![image](https://user-images.githubusercontent.com/70172849/154750489-d0b7a744-6dfb-4311-94e0-4f059cd838c2.png)
 
 10. Frame 9
 
     ![frame9_1](image/frame9_1.png)
+![image](https://user-images.githubusercontent.com/70172849/154750500-644f7291-152d-4f0b-b647-715a2eebb497.png)
 
 11. End Frame
 
     ![end_frame](image/end_frame.png)
+
+12. Interactive_Frame1
+<img width="1425" alt="Screen Shot 2022-02-18 at 13 40 14" src="https://user-images.githubusercontent.com/70172849/154750654-710b3c54-40d3-46f7-a776-41f73f6b0950.png">
+![image](https://user-images.githubusercontent.com/70172849/154750686-d9268b7b-620e-482e-acfa-514ba83c1758.png)
+
+13.Interactive_Frame2
+<img width="1427" alt="Screen Shot 2022-02-18 at 13 41 11" src="https://user-images.githubusercontent.com/70172849/154750783-0773ab0d-2267-4f44-86d3-7300e8f624b5.png">
+![image](https://user-images.githubusercontent.com/70172849/154750808-2f407794-e3bc-44e3-8443-058fd2c388b3.png)
+
+14.Interactive_Frame3
+<img width="1374" alt="Screen Shot 2022-02-18 at 13 41 40" src="https://user-images.githubusercontent.com/70172849/154750844-6b176164-cdf5-42a4-b337-a2fed826948d.png">
+![image](https://user-images.githubusercontent.com/70172849/154750860-13d531b5-1a8d-4b3f-8cc9-2b2db2b17e0b.png)
+
+
+15.Interactive_Frame4
+<img width="1383" alt="Screen Shot 2022-02-18 at 13 42 00" src="https://user-images.githubusercontent.com/70172849/154750889-c2cc664b-2a79-4734-98aa-f2e00853662e.png">
+![image](https://user-images.githubusercontent.com/70172849/154750906-34a9d47b-f3c1-456d-859f-121c97822930.png)
 
