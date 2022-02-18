@@ -1,6 +1,8 @@
 1. Title Frame
 
    ![title_frame](image/title_frame.png)
+![image](https://user-images.githubusercontent.com/70172849/154750214-ee28d5ba-2952-48b2-8399-b0a2ef78260b.png)
+
 
 2. Frame 1
 
