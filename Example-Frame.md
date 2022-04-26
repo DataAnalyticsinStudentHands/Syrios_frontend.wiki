@@ -1,5 +1,39 @@
+# The new idea of the story frame is split by head and body
+
+The biggest difference with the old design add the switch option. 
+All the frame has updown_switch, so the user is able to switch the order of head and body. 
+![image](https://user-images.githubusercontent.com/70172849/165134854-eca99e96-a098-4c6d-8e1c-2b20073ee69f.png)
+
+Frame 6 and 7, also have the left_right_swicth option, so the user can switch components from left to right.
+![image](https://user-images.githubusercontent.com/70172849/165135071-d1b196c6-d144-4e5e-acea-3b142f85b1a2.png)
+
+
+
+The second update is the grid option, with this option user can decide the grid rate between image and text. 
+For example "half" means the image and text component will split row half and half.
+
+## Overall Structure
 
 ![image](https://user-images.githubusercontent.com/70172849/165133850-18435ce4-a84c-479f-8f68-6848c4c46092.png)
+* frame.1 is the text and text structure
+
+## Subcomponent
+For the new frames in the future, we can create more components and combine them with the new frame
+
+### Text Component
+![image](https://user-images.githubusercontent.com/70172849/165135692-c7021923-fd7f-4110-bd85-be9f19c0fb31.png)
+### Images Component (repeat)
+![image](https://user-images.githubusercontent.com/70172849/165135760-1b29ba46-3cc7-47d9-b84f-3bf3edb2dac1.png)
+### Image Component
+![image](https://user-images.githubusercontent.com/70172849/165135816-931663d7-4962-4e7c-9004-99c46d18d4f1.png)
+### Switch Option
+![image](https://user-images.githubusercontent.com/70172849/165135885-a01d76e1-bd76-4549-b753-af21da55b135.png)
+### Grid Option
+![image](https://user-images.githubusercontent.com/70172849/165135979-a13ce64d-7d66-44a9-999d-eadda164b3ff.png)
+![image](https://user-images.githubusercontent.com/70172849/165138460-7901de75-b5ae-41b8-8b2e-17c151945241.png)
+
+### Text
+![image](https://user-images.githubusercontent.com/70172849/165138381-af75de22-fcb2-4873-bd44-2799dcef4dfe.png)
 
 
 ***
