@@ -25,6 +25,7 @@ For the new frames in the future, we can create more components and combine them
 ### Images Component (repeat)
 ![image](https://user-images.githubusercontent.com/70172849/165135760-1b29ba46-3cc7-47d9-b84f-3bf3edb2dac1.png)
 ### Image Component
+size is current not working
 ![image](https://user-images.githubusercontent.com/70172849/165135816-931663d7-4962-4e7c-9004-99c46d18d4f1.png)
 ### Switch Option
 ![image](https://user-images.githubusercontent.com/70172849/165135885-a01d76e1-bd76-4549-b753-af21da55b135.png)
