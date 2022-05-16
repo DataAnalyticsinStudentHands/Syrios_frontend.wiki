@@ -38,7 +38,7 @@ size is current not working
 
 
 ***
-This is the old version of the frames, only use to compare with the new frame design
+#This is the old version of the frames, only use to compare with the new frame design, The old version is not existing anymore
 
 1. Title Frame
 
