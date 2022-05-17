@@ -1,12 +1,10 @@
 # The new idea of the story frame is split by head and body
 
-The biggest difference with the old design add the switch option. 
-All the frame has updown_switch, so the user is able to switch the order of head and body. 
+The biggest difference with the old design is adding the switch option, and all the frame has the up-down switch, so the user is able to switch the order of head and body.
 ![image](https://user-images.githubusercontent.com/70172849/165134854-eca99e96-a098-4c6d-8e1c-2b20073ee69f.png)
 
 Frame 6 and 7, also have the left_right_swicth option, so the user can switch components from left to right.
 ![image](https://user-images.githubusercontent.com/70172849/165135071-d1b196c6-d144-4e5e-acea-3b142f85b1a2.png)
-
 
 
 The second update is the grid option, with this option user can decide the grid rate between image and text. 
