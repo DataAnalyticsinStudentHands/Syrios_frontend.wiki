@@ -5,6 +5,7 @@ The biggest difference with the old design is adding the switch option, and all 
 ![image](https://user-images.githubusercontent.com/70172849/165134854-eca99e96-a098-4c6d-8e1c-2b20073ee69f.png)
 
 Frame 6 and 7, also have the left_right_swicth option, so the user can switch components from left to right.
+
 ![image](https://user-images.githubusercontent.com/70172849/165135071-d1b196c6-d144-4e5e-acea-3b142f85b1a2.png)
 
 
