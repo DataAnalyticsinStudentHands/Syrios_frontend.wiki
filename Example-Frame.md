@@ -15,7 +15,7 @@ For example "half" means the image and text component will split row half and ha
 ## Overall Structure
 
 ![image](https://user-images.githubusercontent.com/70172849/165133850-18435ce4-a84c-479f-8f68-6848c4c46092.png)
-* frame.1 is the text and text structure
+* For example, frame.1 is the text and text structure
 
 ## Subcomponent
 For the new frames in the future, we can create more components and combine them with the new frame
@@ -23,13 +23,15 @@ For the new frames in the future, we can create more components and combine them
 ### Text Component
 ![image](https://user-images.githubusercontent.com/70172849/165135692-c7021923-fd7f-4110-bd85-be9f19c0fb31.png)
 ### Images Component (repeat)
+(4<= number of images <=6)
 ![image](https://user-images.githubusercontent.com/70172849/165135760-1b29ba46-3cc7-47d9-b84f-3bf3edb2dac1.png)
 ### Image Component
 size is current not working
+
 ![image](https://user-images.githubusercontent.com/70172849/165135816-931663d7-4962-4e7c-9004-99c46d18d4f1.png)
-### Switch Option
+### Switch Option (default is false)
 ![image](https://user-images.githubusercontent.com/70172849/165135885-a01d76e1-bd76-4549-b753-af21da55b135.png)
-### Grid Option
+### Grid Option (default is half)
 ![image](https://user-images.githubusercontent.com/70172849/165135979-a13ce64d-7d66-44a9-999d-eadda164b3ff.png)
 ![image](https://user-images.githubusercontent.com/70172849/165138460-7901de75-b5ae-41b8-8b2e-17c151945241.png)
 
