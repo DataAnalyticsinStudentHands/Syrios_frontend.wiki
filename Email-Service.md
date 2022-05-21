@@ -114,3 +114,6 @@ https://syrios.cs.uh.edu/api/download
     "ok": true
 }
 ```
+# Reference
+
+https://docs.strapi.io/developer-docs/latest/development/backend-customization/services.html#adding-a-new-service
