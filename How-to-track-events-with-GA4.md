@@ -68,10 +68,10 @@ Those are GA4 recommended event names, try to use the same name if its listed
 [Track custom events with Google Analytics 4 and Google Tag Manager (2022)](https://www.youtube.com/watch?v=SgZET3DZGEw)
 
 ## Create New Tag
-
+Video Link:
 [Create new Tags](https://www.notion.so/Create-new-Tags-eda2eaf05c1146d3a1904be39adf8d8d)
 
-[Create New Tags on GTM](Create-New-Tags-on-GTM)
+Wiki Document Link:
 [Create New Tags on GTM](Create-New-Tags-on-GTM)
 
 After the testing
