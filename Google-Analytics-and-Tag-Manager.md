@@ -2,4 +2,4 @@
 
 G-2XL6S9VYH0
 
-[Track Events](Track-Event)
+[How to track events with GA4](How-to-track-events-with-GA4)
